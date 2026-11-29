@@ -47,6 +47,12 @@ I'm a **backend developer and IT support engineer** with experience across appli
 A selection of repositories from my GitHub. The illustrations link directly to the source code.
 
 <p align="center">
+  <a href="https://github.com/almoatasembellah/nodra"><img src="./assets/projects/nodra-card.svg" width="100%" alt="Nodra — live Arabic-first womenswear store with a 3D looks runway and a role-based admin dashboard" /></a>
+</p>
+
+<sub>Live at <a href="https://nodra.multiversewebsite.com">nodra.multiversewebsite.com</a> · Laravel 12 API, React 19, MySQL, GSAP, Arabic RTL, Hostinger deployment.</sub>
+
+<p align="center">
   <a href="https://github.com/almoatasembellah/law-firm"><img src="./assets/projects/law-firm-card.svg" width="100%" alt="Al Mahfouz Law Firm — live law firm website with contact requests and a role-based admin dashboard" /></a>
 </p>
 

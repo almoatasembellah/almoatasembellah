@@ -29,6 +29,12 @@
 ## 🚀 مشروعات مختارة
 
 <p align="center">
+  <a href="https://github.com/almoatasembellah/nodra"><img src="./assets/projects/nodra-card.svg" width="100%" alt="Nodra — متجر أزياء حريمي شغال أونلاين بعرض لوكات 3D ولوحة تحكم بالصلاحيات" /></a>
+</p>
+
+<sub>الموقع شغال على <a href="https://nodra.multiversewebsite.com">nodra.multiversewebsite.com</a> · Laravel 12 و React 19 و MySQL و GSAP، عربي RTL، ورفع على Hostinger.</sub>
+
+<p align="center">
   <a href="https://github.com/almoatasembellah/law-firm"><img src="./assets/projects/law-firm-card.svg" width="100%" alt="Al Mahfouz Law Firm — موقع مكتب محاماة شغال أونلاين مع لوحة تحكم وصلاحيات" /></a>
 </p>
 

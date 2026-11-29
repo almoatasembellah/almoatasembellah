@@ -20,8 +20,6 @@
 <rect x="34" y="28" width="168" height="25" rx="12" fill="#12404d" stroke="#208c8c"/>
 <circle class="live" cx="49" cy="40" r="4" fill="#3be2bf"/>
 <text x="62" y="44" fill="#5ce9cc" font-family="Consolas,monospace" font-size="11" letter-spacing="1.4">LIVE CLIENT SITE</text>
-<rect x="214" y="28" width="74" height="25" rx="12" fill="none" stroke="#326278"/>
-<text x="251" y="44" fill="#8fb4c8" font-family="Consolas,monospace" font-size="11" letter-spacing="1.4" text-anchor="middle">LATEST</text>
 <text x="35" y="104" fill="#f2f8ff" font-family="Arial,sans-serif" font-size="39" font-weight="800">AL MAHFOUZ LAW FIRM</text>
 <text x="37" y="137" fill="#a8c1d5" font-family="Arial,sans-serif" font-size="18">Firm website · Contact requests · Admin dashboard · Roles &amp; permissions</text>
 <text x="37" y="183" fill="#4cdbed" font-family="Consolas,monospace" font-size="14">PHP 8 MVC  /  MYSQL  /  BOOTSTRAP 5  /  CPANEL</text>
