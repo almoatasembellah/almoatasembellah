@@ -29,6 +29,12 @@
 ## 🚀 مشروعات مختارة
 
 <p align="center">
+  <a href="https://github.com/almoatasembellah/wardrobe"><img src="./assets/projects/wardrobe-card.svg" width="100%" alt="Wardrobe — منصة لاكتشاف البراندات المصرية بالبحث بالصورة والأسعار المحدّثة ولوحة تحكم بالصلاحيات" /></a>
+</p>
+
+<sub>FastAPI و Next.js و PostgreSQL + pgvector، بحث بالصورة بموديل SigLIP، عربي RTL · مفتوح المصدر.</sub>
+
+<p align="center">
   <a href="https://github.com/almoatasembellah/nodra"><img src="./assets/projects/nodra-card.svg" width="100%" alt="Nodra — متجر أزياء حريمي شغال أونلاين بعرض لوكات 3D ولوحة تحكم بالصلاحيات" /></a>
 </p>
 

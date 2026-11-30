@@ -47,6 +47,12 @@ I'm a **backend developer and IT support engineer** with experience across appli
 A selection of repositories from my GitHub. The illustrations link directly to the source code.
 
 <p align="center">
+  <a href="https://github.com/almoatasembellah/wardrobe"><img src="./assets/projects/wardrobe-card.svg" width="100%" alt="Wardrobe — fashion discovery platform for Egyptian brands with search by photo, live prices and a role-based admin dashboard" /></a>
+</p>
+
+<sub>FastAPI, Next.js, PostgreSQL + pgvector, SigLIP photo search, Arabic RTL · open source.</sub>
+
+<p align="center">
   <a href="https://github.com/almoatasembellah/nodra"><img src="./assets/projects/nodra-card.svg" width="100%" alt="Nodra — live Arabic-first womenswear store with a 3D looks runway and a role-based admin dashboard" /></a>
 </p>
 
