@@ -41,7 +41,7 @@
 <sub>FastAPI و Next.js و PostgreSQL + pgvector، بحث بالصورة بموديل SigLIP، عربي RTL · مفتوح المصدر.</sub>
 
 <p align="center">
-  <a href="https://github.com/almoatasembellah/nodra"><img src="./assets/projects/nodra-card.svg" width="100%" alt="Nodra — متجر أزياء حريمي شغال أونلاين بعرض لوكات 3D ولوحة تحكم بالصلاحيات" /></a>
+  <a href="https://github.com/almoatasembellah/nodra"><img src="./assets/projects/nodra-card.svg" width="100%" alt="نُدرة (Nodra) — متجر أزياء حريمي شغال أونلاين بعرض لوكات 3D ولوحة تحكم بالصلاحيات" /></a>
 </p>
 
 <sub>الموقع شغال على <a href="https://nodra.multiversewebsite.com">nodra.multiversewebsite.com</a> · Laravel 12 و React 19 و MySQL و GSAP، عربي RTL، ورفع على Hostinger.</sub>
