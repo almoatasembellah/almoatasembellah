@@ -47,6 +47,12 @@ I'm a **backend developer and IT support engineer** with experience across appli
 A selection of repositories from my GitHub. The illustrations link directly to the source code.
 
 <p align="center">
+  <a href="https://github.com/almoatasembellah/on-air"><img src="./assets/projects/on-air-card.svg" width="100%" alt="On Air — internal office assistant with live team status, tasks, calls, meetings and a searchable board register; private source repository" /></a>
+</p>
+
+<sub>Private source repository · Laravel 12, React + Inertia, MySQL, Reverb real-time, PWA push notifications, Arabic RTL, role-based permissions.</sub>
+
+<p align="center">
   <a href="https://github.com/almoatasembellah/wardrobe"><img src="./assets/projects/wardrobe-card.svg" width="100%" alt="Wardrobe — fashion discovery platform for Egyptian brands with search by photo, live prices and a role-based admin dashboard" /></a>
 </p>
 

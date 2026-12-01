@@ -29,6 +29,12 @@
 ## 🚀 مشروعات مختارة
 
 <p align="center">
+  <a href="https://github.com/almoatasembellah/on-air"><img src="./assets/projects/on-air-card.svg" width="100%" alt="On Air — مساعد داخلي للمكتب: حالة الفريق لحظة بلحظة، المهام والمكالمات والاجتماعات، وسجل مجلس الإدارة بالبحث؛ الكود خاص" /></a>
+</p>
+
+<sub>المصدر محفوظ في مستودع خاص · Laravel 12 و React + Inertia و MySQL، تحديثات لحظية بـ Reverb، إشعارات PWA، عربي RTL، وصلاحيات لكل دور.</sub>
+
+<p align="center">
   <a href="https://github.com/almoatasembellah/wardrobe"><img src="./assets/projects/wardrobe-card.svg" width="100%" alt="Wardrobe — منصة لاكتشاف البراندات المصرية بالبحث بالصورة والأسعار المحدّثة ولوحة تحكم بالصلاحيات" /></a>
 </p>
 

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="245" viewBox="0 0 1100 245" role="img" aria-label="On Air — internal office assistant with live team status, tasks, calls, meetings and a searchable board register">
+<style>
+@keyframes pulse{0%,100%{opacity:.38}50%{opacity:.9}}
+@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes sweep{0%{transform:translateX(-500px)}100%{transform:translateX(1450px)}}
+@keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes radar{to{transform:rotate(360deg)}}
+@keyframes blip{0%,100%{opacity:0}40%,60%{opacity:1}}
+@keyframes type{0%,10%{transform:scaleX(0)}55%,100%{transform:scaleX(1)}}
+@keyframes row{0%,100%{opacity:.4}50%{opacity:1}}
+.pulse{animation:pulse 3.5s ease-in-out infinite}.float{animation:rise 5s ease-in-out infinite}.sweep{animation:sweep 8s linear infinite}.live{animation:live 1.6s ease-in-out infinite}
+.radar{transform-box:view-box;transform-origin:48px 106px;animation:radar 3s linear infinite}
+.blip{animation:blip 3s ease-in-out infinite}.blip.b{animation-delay:1.1s}.blip.c{animation-delay:2s}
+.type{transform-box:fill-box;transform-origin:left center;animation:type 3.2s steps(12) infinite}
+.row{animation:row 3.2s ease-in-out infinite}.row.b{animation-delay:.4s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081526"/><stop offset=".6" stop-color="#10283b"/><stop offset="1" stop-color="#0b1731"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#25dfb8"/><stop offset="1" stop-color="#4bd3ff"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#25dfb8" stop-opacity="0"/><stop offset="1" stop-color="#25dfb8" stop-opacity=".55"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#84cde3" opacity=".12"/></pattern>
+<clipPath id="clip"><rect width="1100" height="245" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1100" height="245" rx="18" fill="url(#bg)"/><rect width="1100" height="245" fill="url(#grid)"/>
+<circle class="pulse" cx="1010" cy="5" r="190" fill="#1eafba" opacity=".12"/>
+<path d="M0 208H1100" stroke="#39748d" stroke-opacity=".25"/>
+<rect x="34" y="28" width="150" height="25" rx="12" fill="#12404d" stroke="#208c8c"/>
+<circle class="live" cx="49" cy="40" r="4" fill="#3be2bf"/>
+<text x="62" y="44" fill="#5ce9cc" font-family="Consolas,monospace" font-size="11" letter-spacing="1.4">PRIVATE REPO</text>
+<rect x="196" y="28" width="74" height="25" rx="12" fill="none" stroke="#326278"/>
+<text x="233" y="44" fill="#8fb4c8" font-family="Consolas,monospace" font-size="11" letter-spacing="1.4" text-anchor="middle">LATEST</text>
+<text x="35" y="104" fill="#f2f8ff" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="6">ON AIR</text>
+<text x="37" y="137" fill="#a8c1d5" font-family="Arial,sans-serif" font-size="18">Internal office assistant · Live team status · Tasks, calls, meetings · Board register</text>
+<text x="37" y="183" fill="#4cdbed" font-family="Consolas,monospace" font-size="14">LARAVEL 12  /  REACT + INERTIA  /  MYSQL  /  REVERB  /  PWA PUSH  /  ARABIC RTL</text>
+<g transform="translate(730 30)"><g class="float">
+<rect x="0" y="0" width="330" height="177" rx="14" fill="#081522" stroke="#32617b"/>
+<path d="M0 33H330" stroke="#32617b"/><circle cx="18" cy="17" r="4" fill="#ef7980"/><circle cx="34" cy="17" r="4" fill="#ffc86c"/><circle cx="50" cy="17" r="4" fill="#39dcb7"/>
+<text x="312" y="21" fill="#8fb4c8" font-family="Consolas,monospace" font-size="10" text-anchor="end">TEAM STATUS · LIVE</text>
+<g fill="none" stroke="#2f5d75"><circle cx="48" cy="106" r="46"/><circle cx="48" cy="106" r="30"/><circle cx="48" cy="106" r="14"/><path d="M2 106h92M48 60v92"/></g>
+<path class="radar" d="M48 106L94 106A46 46 0 0 0 80 73Z" fill="url(#beam)"/>
+<circle class="blip" cx="70" cy="86" r="3.5" fill="#3be2bf"/><circle class="blip b" cx="28" cy="124" r="3.5" fill="#ffc86c"/><circle class="blip c" cx="62" cy="134" r="3.5" fill="#ef7980"/>
+<g font-family="Consolas,monospace" font-size="10">
+<rect x="112" y="46" width="204" height="30" rx="7" fill="#0e2a35" stroke="#25dfb8"/>
+<circle class="live" cx="128" cy="61" r="4.5" fill="#3be2bf"/><rect x="140" y="57" width="90" height="7" rx="3.5" fill="#2a5268"/><text x="304" y="65" fill="#54e3c6" text-anchor="end">AVAILABLE</text>
+<rect class="row" x="112" y="84" width="204" height="30" rx="7" fill="#0d2233" stroke="#2f5d75"/>
+<circle cx="128" cy="99" r="4.5" fill="#ffc86c"/><rect x="140" y="95" width="70" height="7" rx="3.5" fill="#2a5268"/><text x="304" y="103" fill="#ffd27a" text-anchor="end">IN A MEETING</text>
+<rect class="row b" x="112" y="122" width="204" height="30" rx="7" fill="#0d2233" stroke="#2f5d75"/>
+<circle cx="128" cy="137" r="4.5" fill="#ef7980"/><rect x="140" y="133" width="80" height="7" rx="3.5" fill="#2a5268"/><text x="304" y="141" fill="#ff9aa4" text-anchor="end">DO NOT DISTURB</text>
+<rect x="14" y="158" width="302" height="1" fill="#1d3a4c"/>
+<text x="14" y="172" fill="#8fb4c8">SEARCH ›</text><rect class="type" x="74" y="164" width="120" height="9" rx="2" fill="url(#accent)" opacity=".7"/>
+</g>
+</g></g>
+<rect class="sweep" x="-500" y="0" width="190" height="245" fill="#6af3dc" opacity=".045" transform="skewX(-18)"/>
+</g></svg>
