@@ -73,12 +73,12 @@
 <!-- RECENT-REPOS:START -->
 | Repository | About | Language | Last update |
 | --- | --- | --- | --- |
-| [nodra](https://github.com/almoatasembellah/nodra) | Arabic-first womenswear store with a 3D looks runway. Laravel 12 + React 19, admin roles, live on Hostinger. | PHP | 2026-11-29 |
-| [law-firm](https://github.com/almoatasembellah/law-firm) | — | PHP | 2026-11-21 |
-| [a-product-store](https://github.com/almoatasembellah/a-product-store) | — | HTML | 2024-07-23 |
-| [Notes](https://github.com/almoatasembellah/Notes) | — | PHP | 2024-07-23 |
-| [Invoices](https://github.com/almoatasembellah/Invoices) | — | JavaScript | 2023-09-03 |
-| [Books](https://github.com/almoatasembellah/Books) | — | PHP | 2023-07-28 |
+| [wardrobe](https://github.com/almoatasembellah/wardrobe) | Wardrobe (دولاب): fashion discovery for Egyptian brands. Search by photo, live prices, admin roles. FastAPI, Next.js, PostgreSQL + pgvector. | Python | 2026-12-01 |
+| [law-firm](https://github.com/almoatasembellah/law-firm) | — | PHP | 2026-12-01 |
+| [nodra](https://github.com/almoatasembellah/nodra) | Arabic-first womenswear store with a 3D looks runway. Laravel 12 + React 19, admin roles, live on Hostinger. | PHP | 2026-12-01 |
+| [Roqya](https://github.com/almoatasembellah/Roqya) | — | PHP | 2026-12-01 |
+| [Ocean_books](https://github.com/almoatasembellah/Ocean_books) | — | PHP | 2026-12-01 |
+| [Books](https://github.com/almoatasembellah/Books) | — | PHP | 2026-12-01 |
 <!-- RECENT-REPOS:END -->
 
 <sub>القائمة دي بتتحدّث لوحدها كل يوم من أحدث المستودعات العامة.</sub>
