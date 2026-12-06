@@ -91,12 +91,12 @@ A selection of repositories from my GitHub. The illustrations link directly to t
 <!-- RECENT-REPOS:START -->
 | Repository | About | Language | Last update |
 | --- | --- | --- | --- |
-| [wardrobe](https://github.com/almoatasembellah/wardrobe) | Wardrobe (دولاب): fashion discovery for Egyptian brands. Search by photo, live prices, admin roles. FastAPI, Next.js, PostgreSQL + pgvector. | Python | 2026-12-01 |
 | [law-firm](https://github.com/almoatasembellah/law-firm) | — | PHP | 2026-12-01 |
 | [nodra](https://github.com/almoatasembellah/nodra) | Arabic-first womenswear store with a 3D looks runway. Laravel 12 + React 19, admin roles, live on Hostinger. | PHP | 2026-12-01 |
 | [Roqya](https://github.com/almoatasembellah/Roqya) | — | PHP | 2026-12-01 |
 | [Ocean_books](https://github.com/almoatasembellah/Ocean_books) | — | PHP | 2026-12-01 |
 | [Books](https://github.com/almoatasembellah/Books) | — | PHP | 2026-12-01 |
+| [Invoices](https://github.com/almoatasembellah/Invoices) | — | JavaScript | 2026-12-01 |
 <!-- RECENT-REPOS:END -->
 
 <sub>This list updates itself every day from my newest public repositories.</sub>
